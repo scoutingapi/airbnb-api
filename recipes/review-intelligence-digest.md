@@ -13,10 +13,10 @@ Reputation is spread across platforms and scored on different scales, so problem
 
 ## Get it
 
-- **AI-agent skill + n8n workflow:** [review-intelligence-digest in travel-workflows](https://github.com/scoutingapi/travel-workflows) · rendered detail page: [https://scoutingapi.com/workflows/review-intelligence-digest](https://scoutingapi.com/workflows/review-intelligence-digest)
+- **AI-agent skill + n8n workflow:** [review-intelligence-digest in travel-workflows](https://github.com/stayingapi/travel-workflows) · rendered detail page: [https://stayingapi.com/workflows/review-intelligence-digest](https://stayingapi.com/workflows/review-intelligence-digest)
 - **Endpoints used:** `reviews`, `listing`
 
-Failed/empty calls are free; sandbox calls cost 0. Costs: [https://scoutingapi.com/pricing](https://scoutingapi.com/pricing).
+Failed/empty calls are free; sandbox calls cost 0. Costs: [https://stayingapi.com/pricing](https://stayingapi.com/pricing).
 
 ---
 

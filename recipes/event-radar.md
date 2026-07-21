@@ -13,10 +13,10 @@ Around a concert, conference or holiday weekend, accommodation supply tightens a
 
 ## Get it
 
-- **AI-agent skill + n8n workflow:** [event-radar in travel-workflows](https://github.com/scoutingapi/travel-workflows) · rendered detail page: [https://scoutingapi.com/workflows/event-radar](https://scoutingapi.com/workflows/event-radar)
+- **AI-agent skill + n8n workflow:** [event-radar in travel-workflows](https://github.com/stayingapi/travel-workflows) · rendered detail page: [https://stayingapi.com/workflows/event-radar](https://stayingapi.com/workflows/event-radar)
 - **Endpoints used:** `search`, `availability`, `price-compare`
 
-Failed/empty calls are free; sandbox calls cost 0. Costs: [https://scoutingapi.com/pricing](https://scoutingapi.com/pricing).
+Failed/empty calls are free; sandbox calls cost 0. Costs: [https://stayingapi.com/pricing](https://stayingapi.com/pricing).
 
 ---
 

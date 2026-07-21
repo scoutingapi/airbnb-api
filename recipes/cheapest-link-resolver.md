@@ -13,10 +13,10 @@ Sometimes you do not want a report — you want the answer: the one cheapest boo
 
 ## Get it
 
-- **AI-agent skill + n8n workflow:** [cheapest-link-resolver in travel-workflows](https://github.com/scoutingapi/travel-workflows) · rendered detail page: [https://scoutingapi.com/workflows/cheapest-link-resolver](https://scoutingapi.com/workflows/cheapest-link-resolver)
+- **AI-agent skill + n8n workflow:** [cheapest-link-resolver in travel-workflows](https://github.com/stayingapi/travel-workflows) · rendered detail page: [https://stayingapi.com/workflows/cheapest-link-resolver](https://stayingapi.com/workflows/cheapest-link-resolver)
 - **Endpoints used:** `price-compare`
 
-Failed/empty calls are free; sandbox calls cost 0. Costs: [https://scoutingapi.com/pricing](https://scoutingapi.com/pricing).
+Failed/empty calls are free; sandbox calls cost 0. Costs: [https://stayingapi.com/pricing](https://stayingapi.com/pricing).
 
 ---
 

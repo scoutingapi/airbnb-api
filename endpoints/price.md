@@ -9,9 +9,9 @@ Quote one listing for specific dates and occupancy. Pass the platform-native pla
 ## Example — airbnb
 
 ```bash
-curl -s "https://api.scoutingapi.com/v1/v1/price" \
+curl -s "https://api.stayingapi.com/v1/v1/price" \
   -G \
-  -H "Authorization: Bearer $SCOUTINGAPI_KEY"
+  -H "Authorization: Bearer $STAYINGAPI_KEY"
 ```
 
 ## Parameters
@@ -60,8 +60,8 @@ curl -s "https://api.scoutingapi.com/v1/v1/price" \
 
 ## Credits
 
-Billed only on success; failed/empty calls are free; sandbox calls cost 0. Current costs: [https://scoutingapi.com/pricing](https://scoutingapi.com/pricing) · full contract: [openapi.json](https://api.scoutingapi.com/openapi.json).
+Billed only on success; failed/empty calls are free; sandbox calls cost 0. Current costs: [https://stayingapi.com/pricing](https://stayingapi.com/pricing) · full contract: [openapi.json](https://api.stayingapi.com/openapi.json).
 
 ---
 
-Back to the [airbnb-api README](../README.md) · [Docs](https://scoutingapi.com/docs/endpoints/price)
+Back to the [airbnb-api README](../README.md) · [Docs](https://stayingapi.com/docs/endpoints/price)
